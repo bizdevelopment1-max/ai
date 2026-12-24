@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "datasetVersion": "036f88d54982e86eeef102d6",
-  "createdAt": "2026-11-28T03:31:47.671Z",
-  "pipelineRunId": "46102621724",
-  "codeGitSha": "bbbd290a724545ab537f285ba3894a2a9c05181c",
+  "datasetVersion": "9f007d1c8a08b2b5d063d95a",
+  "createdAt": "2026-12-24T16:54:32.335Z",
+  "pipelineRunId": "51627598049",
+  "codeGitSha": "d944d2f936061a9e94d384cd0019b697494e78ac",
   "catalogVersion": 4,
   "schemaRegistryVersion": 3,
   "sourcePolicyVersion": 5,
@@ -27,7 +27,7 @@
     "minimumApprovals": 1,
     "reviewerId": null
   },
-  "previousVersion": "23742eb1c006640e6408f883",
+  "previousVersion": "036f88d54982e86eeef102d6",
   "datasets": [
     {
       "id": "news-ledger",
@@ -35,9 +35,9 @@
       "role": "normalized-ledger",
       "sensitivity": "internal-operational",
       "publication": "never",
-      "recordCount": 500,
-      "bytes": 3545504,
-      "sha256": "587627ed82a22ea917540af593247bd8995838ee739a98c7ef817aa9d258c4d9",
+      "recordCount": 499,
+      "bytes": 3876558,
+      "sha256": "c404f90a54943be7d93636664a30d5f0e9c8d35826ba62c2eddb11e32fa2b81d",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -48,8 +48,8 @@
       "sensitivity": "internal-operational",
       "publication": "never",
       "recordCount": 662,
-      "bytes": 5737405,
-      "sha256": "484fa51a578861d913d9526738699b2ea7de0e96fb2ab747b22887e3606fda7f",
+      "bytes": 5737047,
+      "sha256": "a062ceb507423b6456f6797f6cdcb5d8bf2909c36d6b157cf7734c7b7fe60a2d",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -59,9 +59,9 @@
       "role": "audit-ledger",
       "sensitivity": "internal-operational",
       "publication": "never",
-      "recordCount": 3830,
-      "bytes": 26912469,
-      "sha256": "41de17e3ef1780a850357ae7289e1022b3f24038b9973de7dac665a1f16f0a7e",
+      "recordCount": 4091,
+      "bytes": 29098123,
+      "sha256": "0ec3e0fde80cb3160beec35dc7af403361284b141db9146077057962a86f74a9",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -72,9 +72,9 @@
       "sensitivity": "internal-operational",
       "publication": "never",
       "recordCount": null,
-      "bytes": 16305493,
-      "sha256": "056650146ee490f8057d0c46ea6673acd22acfa81b13312c9045e4fab8736688",
-      "files": 10,
+      "bytes": 16626102,
+      "sha256": "47b34e1341a354023ddca93d03adf09218b0851a17818db4e07fb910499cbd6d",
+      "files": 12,
       "migrationTriggerExceeded": true
     },
     {
@@ -84,9 +84,9 @@
       "sensitivity": "internal-operational",
       "publication": "never",
       "recordCount": null,
-      "bytes": 19509268,
-      "sha256": "3a7bd7771a16da97d5f4e4b8b3c68d0882c44b5cad0a2feaea8d4ed93f8fd559",
-      "files": 18,
+      "bytes": 19869934,
+      "sha256": "608d0d4d7f59fe62fceddbd5caf50afac84cc8bbf798013064e2a6f0f6fff4ee",
+      "files": 23,
       "migrationTriggerExceeded": true
     },
     {
@@ -96,8 +96,8 @@
       "sensitivity": "public",
       "publication": "public",
       "recordCount": null,
-      "bytes": 1663173,
-      "sha256": "1ddac3fa5bd6dd733d754f459c330e69c92ba2d5a408e2d613f59e9aa18f28fc",
+      "bytes": 1647303,
+      "sha256": "a7a71a54e1d579693d36dd160671ef2886a8807ed46fe3ab90d365174e6a0800",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -109,7 +109,7 @@
       "publication": "never",
       "recordCount": 66,
       "bytes": 52889,
-      "sha256": "46fb1e2181dac9d4a75d664a64f42b83408fb7f60bf6a458063fe7539d281da6",
+      "sha256": "d0c04c01581f9ef0160ed7b8c84316936c05b14f048d168c05ecc5d457660b74",
       "files": 1,
       "migrationTriggerExceeded": false
     },
@@ -120,8 +120,8 @@
       "sensitivity": "public-verified-candidate-view",
       "publication": "public",
       "recordCount": 13,
-      "bytes": 1452079,
-      "sha256": "b213a1d0a7ac4972692055eb8f8c6e4abbd5aac191cdfa3d2fd47a02eb3fb1a6",
+      "bytes": 1437992,
+      "sha256": "e4922d0f704da8f56f0e64645f78f398e2a3ff22e59fca0183fbe97429612edc",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -131,9 +131,9 @@
       "role": "materialized-public-view",
       "sensitivity": "public",
       "publication": "public",
-      "recordCount": 500,
-      "bytes": 980177,
-      "sha256": "4f6d01d5ce23018342bf8bab697780ba8f0dfe8043c0c093643bfdcf6fc30b38",
+      "recordCount": 499,
+      "bytes": 988056,
+      "sha256": "6d148e86114f3e590669dd25182918ff124ca1bb91d8a50e0169457283af3272",
       "files": 1,
       "migrationTriggerExceeded": false
     },
@@ -144,8 +144,8 @@
       "sensitivity": "public",
       "publication": "public",
       "recordCount": 178,
-      "bytes": 2902759,
-      "sha256": "8b54aaafdbc4f160b7630dd0d0988ee9653146152af1c33d1c9c368cc2634c60",
+      "bytes": 2902484,
+      "sha256": "585a47e0b082d77f7d619b183f7feda37a4c1b73d921e15cf55b5c9a78bcd5da",
       "files": 1,
       "migrationTriggerExceeded": true
     },
@@ -156,8 +156,8 @@
       "sensitivity": "public",
       "publication": "public",
       "recordCount": 12,
-      "bytes": 107094,
-      "sha256": "3ba271ce0fa3a5b6d9c2209f4e8f2f668125a06dc5c8e80836c4ba1b4c8096d2",
+      "bytes": 106835,
+      "sha256": "14f42e96fafbb17dd8f47021e28128e6aa8f58376f11954781c59ae4fae20ca7",
       "files": 1,
       "migrationTriggerExceeded": false
     },
@@ -168,8 +168,8 @@
       "sensitivity": "public",
       "publication": "public",
       "recordCount": 24,
-      "bytes": 13705,
-      "sha256": "e3f0992757c5746851d2bd64b435922a65d499204402854ab01d130a517ee6c5",
+      "bytes": 13703,
+      "sha256": "89c0c3c369575b4534ce10b84dffabf308679413a3dcb9fd76f6c51955f483d3",
       "files": 1,
       "migrationTriggerExceeded": false
     },
@@ -180,8 +180,8 @@
       "sensitivity": "internal-operational",
       "publication": "never",
       "recordCount": 50,
-      "bytes": 6262,
-      "sha256": "1d698eaaf09957e6790ebe372c4f2c7d945e1d6dfbf2574e58d3d2cf542a86b8",
+      "bytes": 6269,
+      "sha256": "d4a003022f4bc04c1b1f25f6af8aa0ba3d9521a368b4404d64516e8dc212fc5f",
       "files": 1,
       "migrationTriggerExceeded": false
     }
