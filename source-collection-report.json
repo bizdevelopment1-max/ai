@@ -1,23 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T03:24:04.403Z",
+  "generatedAt": "2026-12-24T16:45:39.751Z",
   "registryVersion": 5,
   "status": "partial",
   "summary": {
-    "runId": "64e28e12ff2ce639d0832511",
-    "observedAt": "2026-11-28T03:24:04.403Z",
+    "runId": "ecb538022b5d559b6d9b82c5",
+    "observedAt": "2026-12-24T16:45:39.751Z",
     "registryVersion": 5,
     "attempted": 51,
-    "healthy": 39,
-    "quiet": 7,
-    "failed": 5,
-    "observations": 360,
-    "newOrRevised": 146
+    "healthy": 40,
+    "quiet": 8,
+    "failed": 3,
+    "observations": 381,
+    "newOrRevised": 311
   },
   "categoryCoverage": [
     {
       "category": "company",
       "itemCount": 40
+    },
+    {
+      "category": "agentic-commerce",
+      "itemCount": 38
     },
     {
       "category": "model-and-open-source",
@@ -28,16 +32,16 @@
       "itemCount": 28
     },
     {
-      "category": "agentic-commerce",
-      "itemCount": 26
-    },
-    {
       "category": "compute-and-edge",
       "itemCount": 26
     },
     {
       "category": "device-and-platform",
-      "itemCount": 23
+      "itemCount": 24
+    },
+    {
+      "category": "app-economics",
+      "itemCount": 21
     },
     {
       "category": "research-release",
@@ -52,11 +56,11 @@
       "itemCount": 17
     },
     {
-      "category": "data-rag-and-vector",
+      "category": "cloud-workload-and-inference",
       "itemCount": 16
     },
     {
-      "category": "cloud-workload-and-inference",
+      "category": "data-rag-and-vector",
       "itemCount": 16
     },
     {
@@ -64,20 +68,16 @@
       "itemCount": 16
     },
     {
-      "category": "app-economics",
-      "itemCount": 15
-    },
-    {
       "category": "ai-application",
       "itemCount": 12
     },
     {
-      "category": "model-and-agent-platform",
-      "itemCount": 9
+      "category": "carrier-bundle",
+      "itemCount": 10
     },
     {
-      "category": "carrier-and-standards",
-      "itemCount": 8
+      "category": "model-and-agent-platform",
+      "itemCount": 9
     },
     {
       "category": "platform-and-enterprise",
@@ -88,11 +88,11 @@
       "itemCount": 8
     },
     {
-      "category": "memory-and-supply-chain",
+      "category": "device-and-form-factor",
       "itemCount": 8
     },
     {
-      "category": "carrier-bundle",
+      "category": "memory-and-supply-chain",
       "itemCount": 8
     },
     {
@@ -102,78 +102,46 @@
   ],
   "streamHealth": [
     {
-      "stream": "official-feed:Stripe Blog",
-      "source": "Stripe Blog",
-      "category": "agentic-commerce",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 110,
-      "activeEndpoint": "https://stripe.com/blog/feed.rss",
-      "attemptedEndpoints": [
-        "https://stripe.com/blog/feed.rss"
-      ]
-    },
-    {
-      "stream": "official-feed:Apple Newsroom",
-      "source": "Apple Newsroom",
+      "stream": "official-feed:Google Blog",
+      "source": "Google Blog",
       "category": "device-and-platform",
       "state": "healthy",
-      "itemCount": 7,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 138,
-      "activeEndpoint": "https://www.apple.com/newsroom/rss-feed.rss",
-      "attemptedEndpoints": [
-        "https://www.apple.com/newsroom/rss-feed.rss"
-      ]
-    },
-    {
-      "stream": "official-feed:Databricks Blog",
-      "source": "Databricks Blog",
-      "category": "data-rag-and-vector",
-      "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 142,
-      "activeEndpoint": "https://www.databricks.com/feed",
+      "durationMs": 164,
+      "activeEndpoint": "https://blog.google/rss/",
       "attemptedEndpoints": [
-        "https://www.databricks.com/feed"
-      ]
-    },
-    {
-      "stream": "official-feed:AWS Machine Learning Blog",
-      "source": "AWS Machine Learning Blog",
-      "category": "cloud-workload-and-inference",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 147,
-      "activeEndpoint": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "attemptedEndpoints": [
-        "https://aws.amazon.com/blogs/machine-learning/feed/"
+        "https://blog.google/rss/"
       ]
     },
     {
       "stream": "official-feed:GSMA Newsroom",
       "source": "GSMA Newsroom",
       "category": "carrier-and-standards",
+      "state": "failed",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "failureSince": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 1,
+      "error": "https://www.gsma.com/newsroom/feed/: HTTP 403",
+      "durationMs": 170
+    },
+    {
+      "stream": "official-feed:Stripe Blog",
+      "source": "Stripe Blog",
+      "category": "agentic-commerce",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 150,
-      "activeEndpoint": "https://www.gsma.com/newsroom/feed/",
+      "durationMs": 202,
+      "activeEndpoint": "https://stripe.com/blog/feed.rss",
       "attemptedEndpoints": [
-        "https://www.gsma.com/newsroom/feed/"
+        "https://stripe.com/blog/feed.rss"
       ]
     },
     {
@@ -182,13 +150,103 @@
       "category": "model-and-open-source",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 161,
+      "durationMs": 255,
       "activeEndpoint": "https://huggingface.co/blog/feed.xml",
       "attemptedEndpoints": [
         "https://huggingface.co/blog/feed.xml"
+      ]
+    },
+    {
+      "stream": "official-feed:AWS Machine Learning Blog",
+      "source": "AWS Machine Learning Blog",
+      "category": "cloud-workload-and-inference",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 266,
+      "activeEndpoint": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "attemptedEndpoints": [
+        "https://aws.amazon.com/blogs/machine-learning/feed/"
+      ]
+    },
+    {
+      "stream": "official-feed:Databricks Blog",
+      "source": "Databricks Blog",
+      "category": "data-rag-and-vector",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 284,
+      "activeEndpoint": "https://www.databricks.com/feed",
+      "attemptedEndpoints": [
+        "https://www.databricks.com/feed"
+      ]
+    },
+    {
+      "stream": "official-feed:Microsoft Azure Blog",
+      "source": "Microsoft Azure Blog",
+      "category": "cloud-workload-and-inference",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 288,
+      "activeEndpoint": "https://azure.microsoft.com/en-us/blog/feed/",
+      "attemptedEndpoints": [
+        "https://azure.microsoft.com/en-us/blog/feed/"
+      ]
+    },
+    {
+      "stream": "official-feed:Apple Newsroom",
+      "source": "Apple Newsroom",
+      "category": "device-and-platform",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 370,
+      "activeEndpoint": "https://www.apple.com/newsroom/rss-feed.rss",
+      "attemptedEndpoints": [
+        "https://www.apple.com/newsroom/rss-feed.rss"
+      ]
+    },
+    {
+      "stream": "official-feed:OpenAI News",
+      "source": "OpenAI News",
+      "category": "model-and-agent-platform",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 430,
+      "activeEndpoint": "https://openai.com/news/rss.xml",
+      "attemptedEndpoints": [
+        "https://openai.com/news/rss.xml"
+      ]
+    },
+    {
+      "stream": "official-feed:Microsoft Official Blog",
+      "source": "Microsoft Official Blog",
+      "category": "platform-and-enterprise",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 431,
+      "activeEndpoint": "https://blogs.microsoft.com/feed/",
+      "attemptedEndpoints": [
+        "https://blogs.microsoft.com/feed/"
       ]
     },
     {
@@ -197,10 +255,10 @@
       "category": "compute-and-edge",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 160,
+      "durationMs": 514,
       "activeEndpoint": "https://blogs.nvidia.com/feed/",
       "attemptedEndpoints": [
         "https://blogs.nvidia.com/feed/"
@@ -212,131 +270,13 @@
       "category": "data-rag-and-vector",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 177,
+      "durationMs": 706,
       "activeEndpoint": "https://weaviate.io/blog/rss.xml",
       "attemptedEndpoints": [
         "https://weaviate.io/blog/rss.xml"
-      ]
-    },
-    {
-      "stream": "official-feed:Google Blog",
-      "source": "Google Blog",
-      "category": "device-and-platform",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 184,
-      "activeEndpoint": "https://blog.google/rss/",
-      "attemptedEndpoints": [
-        "https://blog.google/rss/"
-      ]
-    },
-    {
-      "stream": "official-feed:Kuaishou Investor News",
-      "source": "Kuaishou Investor News",
-      "category": "model-and-agent-platform",
-      "state": "failed",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
-      "failureSince": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 1,
-      "error": "https://ir.kuaishou.com/rss/news-releases.xml: HTTP 403",
-      "durationMs": 180
-    },
-    {
-      "stream": "official-feed:OpenAI News",
-      "source": "OpenAI News",
-      "category": "model-and-agent-platform",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 193,
-      "activeEndpoint": "https://openai.com/news/rss.xml",
-      "attemptedEndpoints": [
-        "https://openai.com/news/rss.xml"
-      ]
-    },
-    {
-      "stream": "official-feed:GitHub AI and ML",
-      "source": "GitHub AI and ML",
-      "category": "developer-ecosystem",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 204,
-      "activeEndpoint": "https://github.blog/ai-and-ml/feed/",
-      "attemptedEndpoints": [
-        "https://github.blog/ai-and-ml/feed/"
-      ]
-    },
-    {
-      "stream": "official-feed:Microsoft Official Blog",
-      "source": "Microsoft Official Blog",
-      "category": "platform-and-enterprise",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 219,
-      "activeEndpoint": "https://blogs.microsoft.com/feed/",
-      "attemptedEndpoints": [
-        "https://blogs.microsoft.com/feed/"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Anthropic",
-      "source": "Anthropic",
-      "category": "model-provider",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 239,
-      "activeEndpoint": "https://www.anthropic.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://www.anthropic.com/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-feed:Microsoft Azure Blog",
-      "source": "Microsoft Azure Blog",
-      "category": "cloud-workload-and-inference",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 257,
-      "activeEndpoint": "https://azure.microsoft.com/en-us/blog/feed/",
-      "attemptedEndpoints": [
-        "https://azure.microsoft.com/en-us/blog/feed/"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Abridge",
-      "source": "Abridge",
-      "category": "company",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 251,
-      "activeEndpoint": "https://www.abridge.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://www.abridge.com/sitemap.xml"
       ]
     },
     {
@@ -345,13 +285,56 @@
       "category": "device-and-platform",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 280,
+      "durationMs": 749,
       "activeEndpoint": "https://android-developers.googleblog.com/feeds/posts/default/-/AI",
       "attemptedEndpoints": [
         "https://android-developers.googleblog.com/feeds/posts/default/-/AI"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Anthropic",
+      "source": "Anthropic",
+      "category": "model-provider",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 863,
+      "activeEndpoint": "https://www.anthropic.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://www.anthropic.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-feed:Kuaishou Investor News",
+      "source": "Kuaishou Investor News",
+      "category": "model-and-agent-platform",
+      "state": "failed",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
+      "failureSince": "2026-11-28T03:24:04.403Z",
+      "consecutiveFailureRuns": 2,
+      "error": "https://ir.kuaishou.com/rss/news-releases.xml: HTTP 403",
+      "durationMs": 966
+    },
+    {
+      "stream": "official-sitemap:Abridge",
+      "source": "Abridge",
+      "category": "company",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 974,
+      "activeEndpoint": "https://www.abridge.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://www.abridge.com/sitemap.xml"
       ]
     },
     {
@@ -360,10 +343,10 @@
       "category": "company",
       "state": "reachable-quiet",
       "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
       "lastSuccessAt": "2026-11-20T22:18:46.613Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 289,
+      "durationMs": 1060,
       "activeEndpoint": "https://stability.ai/sitemap.xml",
       "attemptedEndpoints": [
         "https://stability.ai/sitemap.xml"
@@ -375,43 +358,13 @@
       "category": "competitor-device",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 533,
+      "durationMs": 1497,
       "activeEndpoint": "https://www.honor.com/global/sitemap.xml",
       "attemptedEndpoints": [
         "https://www.honor.com/global/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Juniper Research",
-      "source": "Juniper Research",
-      "category": "research-release",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 640,
-      "activeEndpoint": "https://www.juniperresearch.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://www.juniperresearch.com/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Google DeepMind",
-      "source": "Google DeepMind",
-      "category": "model-and-research",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 666,
-      "activeEndpoint": "https://deepmind.google/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://deepmind.google/sitemap.xml"
       ]
     },
     {
@@ -420,13 +373,58 @@
       "category": "compute-and-edge",
       "state": "healthy",
       "itemCount": 10,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 746,
+      "durationMs": 1948,
       "activeEndpoint": "https://www.qualcomm.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://www.qualcomm.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Juniper Research",
+      "source": "Juniper Research",
+      "category": "research-release",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 1985,
+      "activeEndpoint": "https://www.juniperresearch.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://www.juniperresearch.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:KT Corporate",
+      "source": "KT Corporate",
+      "category": "carrier-bundle",
+      "state": "reachable-quiet",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": null,
+      "consecutiveFailureRuns": 0,
+      "durationMs": 1990,
+      "activeEndpoint": "https://corp.kt.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://corp.kt.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Google DeepMind",
+      "source": "Google DeepMind",
+      "category": "model-and-research",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2018,
+      "activeEndpoint": "https://deepmind.google/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://deepmind.google/sitemap.xml"
       ]
     },
     {
@@ -435,27 +433,44 @@
       "category": "research-release",
       "state": "reachable-quiet",
       "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
       "lastSuccessAt": null,
       "consecutiveFailureRuns": 0,
-      "durationMs": 757,
+      "durationMs": 2088,
       "activeEndpoint": "https://www.canalys.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://www.canalys.com/sitemap.xml"
       ]
     },
     {
-      "stream": "official-sitemap:Counterpoint Research",
-      "source": "Counterpoint Research",
-      "category": "research-release",
-      "state": "failed",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-08-27T11:25:29.534Z",
-      "failureSince": "2026-10-13T01:23:34.363Z",
-      "consecutiveFailureRuns": 143,
-      "error": "https://www.counterpointresearch.com/sitemap.xml: HTTP 403",
-      "durationMs": 827
+      "stream": "official-feed:GitHub AI and ML",
+      "source": "GitHub AI and ML",
+      "category": "developer-ecosystem",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2173,
+      "activeEndpoint": "https://github.blog/ai-and-ml/feed/",
+      "attemptedEndpoints": [
+        "https://github.blog/ai-and-ml/feed/"
+      ]
+    },
+    {
+      "stream": "official-feed:Owned-device Newsroom",
+      "source": "Owned-device Newsroom",
+      "category": "device-and-form-factor",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2291,
+      "activeEndpoint": "https://news.samsung.com/global/feed/rss",
+      "attemptedEndpoints": [
+        "https://news.samsung.com/global/feed/rss"
+      ]
     },
     {
       "stream": "huggingface-trending",
@@ -463,40 +478,10 @@
       "category": "model-and-open-source",
       "state": "healthy",
       "itemCount": 20,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 824
-    },
-    {
-      "stream": "official-sitemap:Runway",
-      "source": "Runway",
-      "category": "company",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 840,
-      "activeEndpoint": "https://runwayml.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://runwayml.com/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:IDC Research",
-      "source": "IDC Research",
-      "category": "research-release",
-      "state": "healthy",
-      "itemCount": 12,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 840,
-      "activeEndpoint": "https://www.idc.com/sitemap_index.xml",
-      "attemptedEndpoints": [
-        "https://www.idc.com/sitemap_index.xml"
-      ]
+      "durationMs": 2239
     },
     {
       "stream": "official-sitemap:OpenAI",
@@ -504,10 +489,10 @@
       "category": "model-provider",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 857,
+      "durationMs": 2291,
       "activeEndpoint": "https://openai.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://openai.com/sitemap.xml"
@@ -519,156 +504,14 @@
       "category": "company",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 859,
+      "durationMs": 2316,
       "activeEndpoint": "https://writer.com/sitemap_index.xml",
       "attemptedEndpoints": [
         "https://writer.com/sitemap_index.xml"
       ]
-    },
-    {
-      "stream": "official-feed:SK hynix Newsroom",
-      "source": "SK hynix Newsroom",
-      "category": "memory-and-supply-chain",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 894,
-      "activeEndpoint": "https://news.skhynix.com/feed/",
-      "attemptedEndpoints": [
-        "https://news.skhynix.com/feed/"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Pew Research Center",
-      "source": "Pew Research Center",
-      "category": "consumer-survey",
-      "state": "reachable-quiet",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 964,
-      "activeEndpoint": "https://www.pewresearch.org/sitemap_index.xml",
-      "attemptedEndpoints": [
-        "https://www.pewresearch.org/sitemap_index.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Sensor Tower",
-      "source": "Sensor Tower",
-      "category": "app-economics",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1016,
-      "activeEndpoint": "https://sensortower.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://sensortower.com/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Verizon Newsroom",
-      "source": "Verizon Newsroom",
-      "category": "carrier-bundle",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1068,
-      "activeEndpoint": "https://www.verizon.com/about/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://www.verizon.com/about/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-sitemap:Lovable",
-      "source": "Lovable",
-      "category": "company",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1113,
-      "activeEndpoint": "https://lovable.dev/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://lovable.dev/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "official-html:Suno Blog",
-      "source": "Suno Blog",
-      "category": "ai-application",
-      "state": "healthy",
-      "itemCount": 12,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1317,
-      "activeEndpoint": "https://suno.com/blog",
-      "attemptedEndpoints": [
-        "https://suno.com/blog"
-      ]
-    },
-    {
-      "stream": "official-sitemap:KT Corporate",
-      "source": "KT Corporate",
-      "category": "carrier-bundle",
-      "state": "reachable-quiet",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": null,
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1325,
-      "activeEndpoint": "https://corp.kt.com/sitemap.xml",
-      "attemptedEndpoints": [
-        "https://corp.kt.com/sitemap.xml"
-      ]
-    },
-    {
-      "stream": "coinbase-agentkit-releases",
-      "source": "Coinbase AgentKit Releases",
-      "category": "agentic-commerce",
-      "state": "healthy",
-      "itemCount": 18,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1325
-    },
-    {
-      "stream": "official-sitemap:Arm Newsroom",
-      "source": "Arm Newsroom",
-      "category": "compute-and-edge",
-      "state": "healthy",
-      "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1351,
-      "activeEndpoint": "https://newsroom.arm.com/sitemap_index.xml",
-      "attemptedEndpoints": [
-        "https://newsroom.arm.com/sitemap_index.xml"
-      ]
-    },
-    {
-      "stream": "github-ai-repositories",
-      "source": "GitHub Repository Search",
-      "category": "developer-ecosystem",
-      "state": "healthy",
-      "itemCount": 20,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1368
     },
     {
       "stream": "official-sitemap:Visa Newsroom",
@@ -676,10 +519,10 @@
       "category": "agentic-commerce",
       "state": "reachable-quiet",
       "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
       "lastSuccessAt": "2026-10-31T19:29:34.165Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 1411,
+      "durationMs": 2425,
       "activeEndpoint": "https://usa.visa.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://usa.visa.com/sitemap.xml"
@@ -691,13 +534,226 @@
       "category": "competitor-device",
       "state": "reachable-quiet",
       "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
       "lastSuccessAt": "2026-11-22T21:10:41.493Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 1610,
+      "durationMs": 2452,
       "activeEndpoint": "https://www.oppo.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://www.oppo.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "coinbase-agentkit-releases",
+      "source": "Coinbase AgentKit Releases",
+      "category": "agentic-commerce",
+      "state": "healthy",
+      "itemCount": 18,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2546
+    },
+    {
+      "stream": "official-sitemap:Lovable",
+      "source": "Lovable",
+      "category": "company",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2599,
+      "activeEndpoint": "https://lovable.dev/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://lovable.dev/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "arxiv-on-device-ai",
+      "source": "arXiv",
+      "category": "academic-and-open-source",
+      "state": "healthy",
+      "itemCount": 20,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2591
+    },
+    {
+      "stream": "official-feed:SK hynix Newsroom",
+      "source": "SK hynix Newsroom",
+      "category": "memory-and-supply-chain",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2666,
+      "activeEndpoint": "https://news.skhynix.com/feed/",
+      "attemptedEndpoints": [
+        "https://news.skhynix.com/feed/"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Counterpoint Research",
+      "source": "Counterpoint Research",
+      "category": "research-release",
+      "state": "failed",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-08-27T11:25:29.534Z",
+      "failureSince": "2026-10-13T01:23:34.363Z",
+      "consecutiveFailureRuns": 144,
+      "error": "https://www.counterpointresearch.com/sitemap.xml: HTTP 403",
+      "durationMs": 2669
+    },
+    {
+      "stream": "official-sitemap:AT&T Newsroom",
+      "source": "AT&T Newsroom",
+      "category": "carrier-bundle",
+      "state": "healthy",
+      "itemCount": 10,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2727,
+      "activeEndpoint": "https://news.google.com/rss/search?q=site%3Aabout.att.com%20(AI%20OR%20agent%20OR%20connectivity)&hl=en-US&gl=US&ceid=US:en",
+      "attemptedEndpoints": [
+        "https://about.att.com/sitemap.xml",
+        "https://news.google.com/rss/search?q=site%3Aabout.att.com%20(AI%20OR%20agent%20OR%20connectivity)&hl=en-US&gl=US&ceid=US:en"
+      ],
+      "fallbackReason": "https://about.att.com/sitemap.xml: HTTP 403",
+      "fallbackSourceTier": "reported"
+    },
+    {
+      "stream": "xiaomi-global-discovery",
+      "source": "Xiaomi Global Discover API",
+      "category": "competitor-device",
+      "state": "healthy",
+      "itemCount": 9,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2721
+    },
+    {
+      "stream": "official-sitemap:Mastercard Newsroom",
+      "source": "Mastercard Newsroom",
+      "category": "agentic-commerce",
+      "state": "healthy",
+      "itemCount": 12,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2800,
+      "activeEndpoint": "https://news.google.com/rss/search?q=site%3Amastercard.com%2Fnews%20(AI%20OR%20agentic%20commerce%20OR%20payment)&hl=en-US&gl=US&ceid=US:en",
+      "attemptedEndpoints": [
+        "https://www.mastercard.com/sitemap.xml",
+        "https://news.google.com/rss/search?q=site%3Amastercard.com%2Fnews%20(AI%20OR%20agentic%20commerce%20OR%20payment)&hl=en-US&gl=US&ceid=US:en"
+      ],
+      "fallbackReason": "https://www.mastercard.com/sitemap.xml: HTTP 403",
+      "fallbackSourceTier": "reported"
+    },
+    {
+      "stream": "github-ai-repositories",
+      "source": "GitHub Repository Search",
+      "category": "developer-ecosystem",
+      "state": "healthy",
+      "itemCount": 20,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2892
+    },
+    {
+      "stream": "official-sitemap:Verizon Newsroom",
+      "source": "Verizon Newsroom",
+      "category": "carrier-bundle",
+      "state": "reachable-quiet",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 2952,
+      "activeEndpoint": "https://www.verizon.com/about/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://www.verizon.com/about/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Sensor Tower",
+      "source": "Sensor Tower",
+      "category": "app-economics",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3001,
+      "activeEndpoint": "https://sensortower.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://sensortower.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-html:MiniMax News",
+      "source": "MiniMax News",
+      "category": "model-and-agent-platform",
+      "state": "healthy",
+      "itemCount": 1,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3130,
+      "activeEndpoint": "https://www.minimax.io/news",
+      "attemptedEndpoints": [
+        "https://www.minimax.io/news"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Pew Research Center",
+      "source": "Pew Research Center",
+      "category": "consumer-survey",
+      "state": "reachable-quiet",
+      "itemCount": 0,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3204,
+      "activeEndpoint": "https://www.pewresearch.org/sitemap_index.xml",
+      "attemptedEndpoints": [
+        "https://www.pewresearch.org/sitemap_index.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:Runway",
+      "source": "Runway",
+      "category": "company",
+      "state": "healthy",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3236,
+      "activeEndpoint": "https://runwayml.com/sitemap.xml",
+      "attemptedEndpoints": [
+        "https://runwayml.com/sitemap.xml"
+      ]
+    },
+    {
+      "stream": "official-html:Suno Blog",
+      "source": "Suno Blog",
+      "category": "ai-application",
+      "state": "healthy",
+      "itemCount": 12,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3303,
+      "activeEndpoint": "https://suno.com/blog",
+      "attemptedEndpoints": [
+        "https://suno.com/blog"
       ]
     },
     {
@@ -706,61 +762,43 @@
       "category": "company",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 1620,
+      "durationMs": 3392,
       "activeEndpoint": "https://sierra.ai/sitemap.xml",
       "attemptedEndpoints": [
         "https://sierra.ai/sitemap.xml"
       ]
     },
     {
-      "stream": "xiaomi-global-discovery",
-      "source": "Xiaomi Global Discover API",
-      "category": "competitor-device",
+      "stream": "official-sitemap:Arm Newsroom",
+      "source": "Arm Newsroom",
+      "category": "compute-and-edge",
       "state": "healthy",
-      "itemCount": 9,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "itemCount": 8,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 1648
-    },
-    {
-      "stream": "arxiv-on-device-ai",
-      "source": "arXiv",
-      "category": "academic-and-open-source",
-      "state": "healthy",
-      "itemCount": 20,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 1660
-    },
-    {
-      "stream": "apple-app-store-ai-chart",
-      "source": "App Store Marketing Tools",
-      "category": "app-economics",
-      "state": "healthy",
-      "itemCount": 7,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 2554
-    },
-    {
-      "stream": "official-html:MiniMax News",
-      "source": "MiniMax News",
-      "category": "model-and-agent-platform",
-      "state": "healthy",
-      "itemCount": 1,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 0,
-      "durationMs": 2586,
-      "activeEndpoint": "https://www.minimax.io/news",
+      "durationMs": 3485,
+      "activeEndpoint": "https://newsroom.arm.com/sitemap_index.xml",
       "attemptedEndpoints": [
-        "https://www.minimax.io/news"
+        "https://newsroom.arm.com/sitemap_index.xml"
+      ]
+    },
+    {
+      "stream": "official-sitemap:IDC Research",
+      "source": "IDC Research",
+      "category": "research-release",
+      "state": "healthy",
+      "itemCount": 12,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3711,
+      "activeEndpoint": "https://www.idc.com/sitemap_index.xml",
+      "attemptedEndpoints": [
+        "https://www.idc.com/sitemap_index.xml"
       ]
     },
     {
@@ -769,14 +807,25 @@
       "category": "consumer-survey",
       "state": "healthy",
       "itemCount": 8,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 2889,
+      "durationMs": 3899,
       "activeEndpoint": "https://www.nri.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://www.nri.com/sitemap.xml"
       ]
+    },
+    {
+      "stream": "apple-app-store-ai-chart",
+      "source": "App Store Marketing Tools",
+      "category": "app-economics",
+      "state": "healthy",
+      "itemCount": 13,
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
+      "lastSuccessAt": "2026-12-24T16:45:39.751Z",
+      "consecutiveFailureRuns": 0,
+      "durationMs": 3912
     },
     {
       "stream": "official-sitemap:SKT Newsroom",
@@ -784,53 +833,14 @@
       "category": "carrier-bundle",
       "state": "reachable-quiet",
       "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
+      "lastAttemptAt": "2026-12-24T16:45:39.751Z",
       "lastSuccessAt": "2026-08-16T02:54:08.429Z",
       "consecutiveFailureRuns": 0,
-      "durationMs": 19978,
+      "durationMs": 20620,
       "activeEndpoint": "https://news.sktelecom.com/sitemap.xml",
       "attemptedEndpoints": [
         "https://news.sktelecom.com/sitemap.xml"
       ]
-    },
-    {
-      "stream": "official-sitemap:Mastercard Newsroom",
-      "source": "Mastercard Newsroom",
-      "category": "agentic-commerce",
-      "state": "failed",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
-      "failureSince": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 1,
-      "error": "https://www.mastercard.com/sitemap.xml: HTTP 403 | https://news.google.com/rss/search?q=site%3Amastercard.com%2Fnews%20(AI%20OR%20agentic%20commerce%20OR%20payment)&hl=en-US&gl=US&ceid=US:en: HTTP 503",
-      "durationMs": 22057
-    },
-    {
-      "stream": "official-sitemap:AT&T Newsroom",
-      "source": "AT&T Newsroom",
-      "category": "carrier-bundle",
-      "state": "failed",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
-      "failureSince": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 1,
-      "error": "https://about.att.com/sitemap.xml: HTTP 403 | https://news.google.com/rss/search?q=site%3Aabout.att.com%20(AI%20OR%20agent%20OR%20connectivity)&hl=en-US&gl=US&ceid=US:en: HTTP 503",
-      "durationMs": 24944
-    },
-    {
-      "stream": "official-feed:Owned-device Newsroom",
-      "source": "Owned-device Newsroom",
-      "category": "device-and-form-factor",
-      "state": "failed",
-      "itemCount": 0,
-      "lastAttemptAt": "2026-11-28T03:24:04.403Z",
-      "lastSuccessAt": "2026-11-24T05:23:51.091Z",
-      "failureSince": "2026-11-28T03:24:04.403Z",
-      "consecutiveFailureRuns": 1,
-      "error": "https://news.samsung.com/global/feed/rss: This operation was aborted | https://news.samsung.com/global/feed/: This operation was aborted | https://news.google.com/rss/search?q=site%3Anews.samsung.com%2Fglobal%20(AI%20OR%20fold%20OR%20satell",
-      "durationMs": 48961
     }
   ],
   "connectorStatus": [
@@ -840,7 +850,7 @@
       "category": "competitor-device",
       "status": "executed",
       "itemCount": 9,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     },
     {
       "id": "coinbase-agentkit-releases",
@@ -848,7 +858,7 @@
       "category": "agentic-commerce",
       "status": "executed",
       "itemCount": 18,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     },
     {
       "id": "sec-edgar-company-submissions",
@@ -904,7 +914,7 @@
       "category": "academic-and-open-source",
       "status": "executed",
       "itemCount": 20,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     },
     {
       "id": "huggingface-trending",
@@ -912,7 +922,7 @@
       "category": "model-and-open-source",
       "status": "executed",
       "itemCount": 20,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     },
     {
       "id": "github-ai-repositories",
@@ -920,15 +930,15 @@
       "category": "developer-ecosystem",
       "status": "executed",
       "itemCount": 20,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     },
     {
       "id": "apple-app-store-ai-chart",
       "source": "App Store Marketing Tools",
       "category": "app-economics",
       "status": "executed",
-      "itemCount": 7,
-      "lastExecutedAt": "2026-11-28T03:24:04.403Z"
+      "itemCount": 13,
+      "lastExecutedAt": "2026-12-24T16:45:39.751Z"
     }
   ],
   "ledger": {
@@ -937,8 +947,9 @@
     "partitions": [
       "2026-08",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
-    "cumulativeEvents": 15870
+    "cumulativeEvents": 16181
   }
 }
