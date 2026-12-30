@@ -1,9 +1,322 @@
 {
-  "generatedAt": "2026-12-24T16:54:05.296Z",
+  "generatedAt": "2026-12-30T17:22:22.645Z",
   "schemaVersion": 1,
   "policy": "상업 필드 6개 또는 행위 주체가 모두 확인되지 않으면 공개하지 않고 검토 대기열로 이동합니다.",
-  "total": 207,
+  "total": 202,
   "rows": [
+    {
+      "type": "monetization",
+      "company": "Meta AI",
+      "candidateModel": "ads",
+      "signal": "Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/ Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals",
+      "model": "ads",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Meta AI",
+          "buyer": "",
+          "offering": "financially by buying your AWS service",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "SiliconANGLE",
+      "date": "2026-12-30",
+      "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Anthropic",
+      "candidateModel": "usage",
+      "signal": "For companies with Zero Data Retention (ZDR) agreements, the new rule applies whether they use Claude through the API, Claude Code, AWS Bedrock, Google Cloud, or Microsoft Foundry, according to Anthropic",
+      "model": "usage",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Anthropic",
+          "buyer": "companies",
+          "offering": "the new rule app",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "The Decoder",
+      "date": "2026-12-30",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Meta AI",
+      "candidateKind": "invest",
+      "signal": "The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying",
+      "kind": "invest",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "TechCrunch",
+      "date": "2026-12-30",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "OpenAI",
+      "candidateKind": "expand",
+      "signal": "Higgsfield recently launched Cinema Studio, a horizontal workspace designed for trailers and short films",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Higgsfield recently launched Cinema Studio, a horizontal workspace designed for trailers and short films."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "OpenAI",
+      "date": "2026-12-30",
+      "url": "https://openai.com/index/higgsfield/",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "OpenAI",
+      "candidateKind": "expand",
+      "signal": "“As our use cases expand, and as the models shift, we have to constantly evaluate AI projects to maintain accuracy.”",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "“As our use cases expand, and as the models shift, we have to constantly evaluate AI projects to maintain accuracy.”"
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "OpenAI",
+      "date": "2026-12-30",
+      "url": "https://openai.com/index/bny/",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "OpenAI",
+      "candidateModel": "enterprise",
+      "signal": "Cisco and OpenAI redefine enterprise engineering with Codex",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "OpenAI",
+          "buyer": "developer",
+          "offering": "mission-critical software",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "OpenAI",
+      "date": "2026-12-30",
+      "url": "https://openai.com/index/cisco/",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Amazon",
+      "candidateKind": "expand",
+      "signal": "Time and efficiency: Each product launch involved gathering and synthesizing information from more than 20 data sources, including JIRA tickets, Confluence pages, Figma design specs, product requirements documents (PRDs), marketing decks, and Slack conversations",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Time and efficiency: Each product launch involved gathering and synthesizing information from more than 20 data sources, including JIRA tickets, Confluence pages, Figma design specs, product requirements documents (PRDs), marketing decks, and Slack conversations."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "AWS Machine Learning Blog",
+      "date": "2026-12-30",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Lovable",
+      "candidateModel": "ads",
+      "signal": "Readers who trust your criticism become repeat visitors—and that consistent traffic opens doors to ad revenue and affiliate partnerships",
+      "model": "ads",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Lovable",
+          "buyer": "",
+          "offering": "",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "offering",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Lovable",
+      "date": "2026-12-29",
+      "url": "https://lovable.dev/templates/websites/blog/cineverse-film-review-criticism-blog-template",
+      "reasons": [
+        "missing:buyer",
+        "missing:offering",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Lovable",
+      "candidateKind": "partner",
+      "signal": "Readers who trust your criticism become repeat visitors—and that consistent traffic opens doors to ad revenue and affiliate partnerships",
+      "kind": "partner",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Readers who trust your criticism become repeat visitors—and that consistent traffic opens doors to ad revenue and affiliate partnerships."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "Lovable",
+      "date": "2026-12-29",
+      "url": "https://lovable.dev/templates/websites/blog/cineverse-film-review-criticism-blog-template",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Lovable",
+      "candidateModel": "usage",
+      "signal": "Each review page displays star ratings, director and cast credits, runtime, genre, and a related movies section—everything a film criticism site needs",
+      "model": "usage",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Lovable",
+          "buyer": "",
+          "offering": "",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "offering",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Lovable",
+      "date": "2026-12-29",
+      "url": "https://lovable.dev/templates/websites/blog/cineverse-film-review-criticism-blog-template",
+      "reasons": [
+        "missing:buyer",
+        "missing:offering",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Amazon",
+      "candidateModel": "enterprise",
+      "signal": "As those assistants, and the teams building on them, moved from answering questions to taking action in enterprise systems, three problems surfaced: Duplicated integration work – Teams were building their own connections to Jira, GitHub, Google Workspace, and internal services, with inconsistent authentication and personal access tokens on laptops",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Amazon",
+          "buyer": "",
+          "offering": "MCP Gateway for people and agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "AWS Machine Learning Blog",
+      "date": "2026-12-28",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
     {
       "type": "monetization",
       "company": "Google DeepMind",
@@ -29,7 +342,7 @@
       },
       "source": "The Decoder",
       "date": "2026-12-24",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -115,7 +428,7 @@
       },
       "source": "AWS Machine Learning Blog",
       "date": "2026-12-23",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
       "reasons": [
         "missing:billingUnit",
         "missing:priceOrRevenue",
@@ -147,7 +460,73 @@
       },
       "source": "AWS Machine Learning Blog",
       "date": "2026-12-23",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Google DeepMind",
+      "candidateModel": "hardware",
+      "signal": "GitHub - joungminsung/OpenPhoneUse: Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you. Works with ChatGPT, Claude, Gemini, Grok and OpenAI-compatible servers. No PC, root or ADB",
+      "model": "hardware",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Google DeepMind",
+          "buyer": "",
+          "offering": "Open-source AI phone agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "url": "https://github.com/joungminsung/OpenPhoneUse",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Google DeepMind",
+      "candidateModel": "hardware",
+      "signal": "Notifications You must be signed in to change notification settings Star 278 ( 278 ) You must be signed in to star a repository Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you",
+      "model": "hardware",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Google DeepMind",
+          "buyer": "",
+          "offering": "Open-source AI phone agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "GitHub",
+      "date": "2026-12-22",
+      "url": "https://github.com/joungminsung/OpenPhoneUse",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -173,7 +552,7 @@
       },
       "source": "Google DeepMind",
       "date": "2026-12-22",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -202,7 +581,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "reasons": [
         "missing:billingUnit",
         "missing:priceOrRevenue",
@@ -234,7 +613,7 @@
       },
       "source": "OpenAI",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -267,7 +646,7 @@
       },
       "source": "OpenAI",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -300,7 +679,7 @@
       },
       "source": "OpenAI",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -490,7 +869,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -513,7 +892,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-22",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -554,6 +933,60 @@
       ]
     },
     {
+      "type": "monetization",
+      "company": "OpenAI",
+      "candidateModel": "enterprise",
+      "signal": "Here are the results: ChatGPT Enterprise has seen incredible adoption, with 95% of respondents saying they use it weekly 92% of employees saved over 2 hours per week in productivity gains ChatGPT Enterprise has sped up code debugging times by 75%, greatly improving engineering productivity",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "OpenAI",
+          "buyer": "",
+          "offering": "2 hours per week in product",
+          "billingUnit": "annual",
+          "priceOrRevenue": "$500",
+          "recurringRevenue": "yes"
+        },
+        "missing": [
+          "buyer"
+        ]
+      },
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/holiday-extras/",
+      "reasons": [
+        "missing:buyer"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "OpenAI",
+      "candidateModel": "enterprise",
+      "signal": "All of this has cumulatively resulted in over 500 hours saved per week across the company This represents an equivalent of $500k in annual savings Employees are happier and more productive, and continue to find ways to use ChatGPT Enterprise to boost their productivity and creativity",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "OpenAI",
+          "buyer": "",
+          "offering": "2 hours per week in product",
+          "billingUnit": "annual",
+          "priceOrRevenue": "$500",
+          "recurringRevenue": "yes"
+        },
+        "missing": [
+          "buyer"
+        ]
+      },
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/holiday-extras/",
+      "reasons": [
+        "missing:buyer"
+      ]
+    },
+    {
       "type": "direction",
       "company": "Amazon",
       "candidateKind": "invest",
@@ -571,7 +1004,7 @@
       },
       "source": "AWS Machine Learning Blog",
       "date": "2026-12-22",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -594,39 +1027,68 @@
       },
       "source": "AWS Machine Learning Blog",
       "date": "2026-12-22",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
     },
     {
       "type": "monetization",
-      "company": "Google DeepMind",
+      "company": "Apple",
       "candidateModel": "hardware",
-      "signal": "GitHub - joungminsung/OpenPhoneUse: Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you. Works with ChatGPT, Claude, Gemini, Grok and OpenAI-compatible servers. No PC, root or ADB",
+      "signal": "If you bought one of the following devices between June 10, 2024, and March 29, 2025, you could be eligible to receive a settlement payment: The iPhone 15 Pro and iPhone 15 Pro Max are included because they have the processor and memory to run Apple Intelligence features",
       "model": "hardware",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Google DeepMind",
+          "seller": "Apple",
           "buyer": "",
-          "offering": "Open-source AI phone agent",
+          "offering": "Day to Grab Part of App",
           "billingUnit": "",
-          "priceOrRevenue": "",
+          "priceOrRevenue": "$250 Million",
           "recurringRevenue": ""
         },
         "missing": [
           "buyer",
           "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "CNET",
+      "date": "2026-12-21",
+      "url": "https://www.cnet.com/tech/mobile/apple-iphone-ai-settlement-deadline-dec-21",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Google DeepMind",
+      "candidateModel": "hardware",
+      "signal": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
+      "model": "hardware",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Google DeepMind",
+          "buyer": "users",
+          "offering": "talk to the Google Home app",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
           "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "GitHub",
-      "date": "2026-12-22",
-      "url": "https://github.com/joungminsung/OpenPhoneUse",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "url": "https://www.androidauthority.com/gemini-for-home-update-3748908",
       "reasons": [
-        "missing:buyer",
         "missing:billingUnit",
         "missing:priceOrRevenue",
         "missing:recurringRevenue"
@@ -636,30 +1098,28 @@
       "type": "monetization",
       "company": "Google DeepMind",
       "candidateModel": "hardware",
-      "signal": "Notifications You must be signed in to change notification settings Star 278 ( 278 ) You must be signed in to star a repository Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you",
+      "signal": "Today, Google announced that the Google Home app can now take the same questions and requests as Google Home devices",
       "model": "hardware",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "seller": "Google DeepMind",
-          "buyer": "",
-          "offering": "Open-source AI phone agent",
+          "buyer": "users",
+          "offering": "talk to the Google Home app",
           "billingUnit": "",
           "priceOrRevenue": "",
           "recurringRevenue": ""
         },
         "missing": [
-          "buyer",
           "billingUnit",
           "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "GitHub",
-      "date": "2026-12-22",
-      "url": "https://github.com/joungminsung/OpenPhoneUse",
+      "source": "Android Authority",
+      "date": "2026-12-21",
+      "url": "https://www.androidauthority.com/gemini-for-home-update-3748908",
       "reasons": [
-        "missing:buyer",
         "missing:billingUnit",
         "missing:priceOrRevenue",
         "missing:recurringRevenue"
@@ -683,7 +1143,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "url": "https://openai.com/index/gpt-ada-physics",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -713,7 +1173,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/two-thirds-of-business-leaders-believe-their-company-has-already-suffered-an-ai-data-breach/",
+      "url": "https://writer.com/blog/two-thirds-of-business-leaders-believe-their-company-has-already-suffered-an-ai-data-breach",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -745,7 +1205,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/palmyra-x6-major-harness-release/",
+      "url": "https://writer.com/blog/palmyra-x6-major-harness-release",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -770,7 +1230,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/palmyra-x6-major-harness-release/",
+      "url": "https://writer.com/blog/palmyra-x6-major-harness-release",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -793,7 +1253,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/palmyra-x6-major-harness-release/",
+      "url": "https://writer.com/blog/palmyra-x6-major-harness-release",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -823,7 +1283,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/agentic-transparency-model/",
+      "url": "https://writer.com/blog/agentic-transparency-model",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -849,7 +1309,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/the-five-must-haves-of-trustworthy-generative-ai/",
+      "url": "https://writer.com/blog/the-five-must-haves-of-trustworthy-generative-ai",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -879,7 +1339,106 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/the-five-must-haves-of-trustworthy-generative-ai/",
+      "url": "https://writer.com/blog/the-five-must-haves-of-trustworthy-generative-ai",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Writer",
+      "candidateModel": "enterprise",
+      "signal": "Enterprise transformation articles",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Writer",
+          "buyer": "",
+          "offering": "There are many costs healthcare plan",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Writer",
+      "date": "2026-12-21",
+      "url": "https://writer.com/blog/category/enterprise-transformation/",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Writer",
+      "candidateModel": "enterprise",
+      "signal": "Strategic frameworks and best practices for scaling AI across the enterprise Enterprise transformation – 4 min read Three ways teams use the WRITER and Adobe connector Writer Team Enterprise transformation – 16 min read AI rerouted the buyer journey",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Writer",
+          "buyer": "",
+          "offering": "There are many costs healthcare plan",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Writer",
+      "date": "2026-12-21",
+      "url": "https://writer.com/blog/category/enterprise-transformation/",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Writer",
+      "candidateModel": "enterprise",
+      "signal": "Writer Team AI in action , Enterprise transformation , Healthcare & life sciences – 5 min read There are many costs healthcare plans can’t control",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Writer",
+          "buyer": "",
+          "offering": "There are many costs healthcare plan",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Writer",
+      "date": "2026-12-21",
+      "url": "https://writer.com/blog/category/enterprise-transformation/",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -905,7 +1464,7 @@
       },
       "source": "Writer",
       "date": "2026-12-21",
-      "url": "https://writer.com/blog/personalized-ai-taking-your-side/",
+      "url": "https://writer.com/blog/personalized-ai-taking-your-side",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -934,7 +1493,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://openai.com/index/voyager/",
+      "url": "https://openai.com/index/voyager",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -959,7 +1518,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://openai.com/index/voyager/",
+      "url": "https://openai.com/index/voyager",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -982,7 +1541,7 @@
       },
       "source": "OpenAI News",
       "date": "2026-12-21",
-      "url": "https://openai.com/index/voyager/",
+      "url": "https://openai.com/index/voyager",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -1005,7 +1564,7 @@
       },
       "source": "Microsoft Azure Blog",
       "date": "2026-12-21",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -1132,99 +1691,6 @@
       ]
     },
     {
-      "type": "monetization",
-      "company": "Google DeepMind",
-      "candidateModel": "hardware",
-      "signal": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Google DeepMind",
-          "buyer": "users",
-          "offering": "talk to the Google Home app",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Android Authority",
-      "date": "2026-12-21",
-      "url": "https://www.androidauthority.com/gemini-for-home-update-3748908/",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Google DeepMind",
-      "candidateModel": "hardware",
-      "signal": "Today, Google announced that the Google Home app can now take the same questions and requests as Google Home devices",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Google DeepMind",
-          "buyer": "users",
-          "offering": "talk to the Google Home app",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Android Authority",
-      "date": "2026-12-21",
-      "url": "https://www.androidauthority.com/gemini-for-home-update-3748908/",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Apple",
-      "candidateModel": "hardware",
-      "signal": "If you bought one of the following devices between June 10, 2024, and March 29, 2025, you could be eligible to receive a settlement payment: The iPhone 15 Pro and iPhone 15 Pro Max are included because they have the processor and memory to run Apple Intelligence features",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Apple",
-          "buyer": "",
-          "offering": "Day to Grab Part of App",
-          "billingUnit": "",
-          "priceOrRevenue": "$250 Million",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "CNET",
-      "date": "2026-12-21",
-      "url": "https://www.cnet.com/tech/mobile/apple-iphone-ai-settlement-deadline-dec-21/",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
       "type": "direction",
       "company": "Sierra AI",
       "candidateKind": "expand",
@@ -1277,6 +1743,72 @@
         "missing:buyer",
         "missing:offering",
         "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Amazon",
+      "candidateModel": "usage",
+      "signal": "For our sample scenario, the figure we found most useful per session was the inference share itself, which ranged from 61.8 percent in a single-turn session to 94.6 percent in the four-turn session",
+      "model": "usage",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Amazon",
+          "buyer": "",
+          "offering": "Understanding AI agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Amazon Web Services",
+      "date": "2026-12-18",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Amazon",
+      "candidateModel": "enterprise",
+      "signal": "Figure 1: Agent cost visibility in Amazon Bedrock AgentCore Observability Forrester’s The State of Agentic AI in 2026 highlights how uncertainty around return on investment (ROI) continues to keep enterprise ambition in pilot mode",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Amazon",
+          "buyer": "",
+          "offering": "Understanding AI agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Amazon Web Services",
+      "date": "2026-12-18",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
         "missing:recurringRevenue"
       ]
     },
@@ -1381,35 +1913,6 @@
     },
     {
       "type": "monetization",
-      "company": "Sierra AI",
-      "candidateModel": "enterprise",
-      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
-      "model": "enterprise",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Sierra AI",
-          "buyer": "companies",
-          "offering": "api",
-          "billingUnit": "",
-          "priceOrRevenue": "$150M",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Sierra AI",
-      "date": "2026-12-18",
-      "url": "https://sierra.ai/blog/industry",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
       "company": "Microsoft",
       "candidateModel": "subscription",
       "signal": "You can enable Microsoft Defender for Cloud on your Azure subscription to assess your security posture and protect your workloads, with a free trial of up to 30 days for eligible plans",
@@ -1431,7 +1934,7 @@
       },
       "source": "Microsoft Azure Blog",
       "date": "2026-12-18",
-      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization",
       "reasons": [
         "missing:buyer",
         "missing:priceOrRevenue"
@@ -1461,69 +1964,78 @@
       ]
     },
     {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "For our sample scenario, the figure we found most useful per session was the inference share itself, which ranged from 61.8 percent in a single-turn session to 94.6 percent in the four-turn session",
-      "model": "usage",
+      "type": "direction",
+      "company": "OpenAI",
+      "candidateKind": "expand",
+      "signal": "With the help of agentic development, the team built and launched the Radisson Hotels plugin ⁠ (opens in a new window) in just six weeks",
+      "kind": "expand",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Understanding AI agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
+          "entity": "",
+          "actionStatement": "With the help of agentic development, the team built and launched the Radisson Hotels plugin ⁠ (opens in a new window) in just six weeks."
         },
         "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
+          "entityMentionInEvidenceLine"
         ]
       },
-      "source": "Amazon Web Services",
+      "source": "OpenAI",
       "date": "2026-12-18",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "url": "https://openai.com/index/radisson/",
       "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
+        "missing:entityMentionInEvidenceLine"
       ]
     },
     {
       "type": "monetization",
-      "company": "Amazon",
+      "company": "Sierra AI",
       "candidateModel": "enterprise",
-      "signal": "Figure 1: Agent cost visibility in Amazon Bedrock AgentCore Observability Forrester’s The State of Agentic AI in 2026 highlights how uncertainty around return on investment (ROI) continues to keep enterprise ambition in pilot mode",
+      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
       "model": "enterprise",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Understanding AI agent",
+          "seller": "Sierra AI",
+          "buyer": "companies",
+          "offering": "api",
           "billingUnit": "",
-          "priceOrRevenue": "",
+          "priceOrRevenue": "$150M",
           "recurringRevenue": ""
         },
         "missing": [
-          "buyer",
           "billingUnit",
-          "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "Amazon Web Services",
+      "source": "Sierra AI",
       "date": "2026-12-18",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "url": "https://sierra.ai/blog/industry",
       "reasons": [
-        "missing:buyer",
         "missing:billingUnit",
-        "missing:priceOrRevenue",
         "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Hugging Face",
+      "candidateKind": "expand",
+      "signal": "Wang said she oversaw the launch of six OpenAI models, which involved “an immense amount of top-down pressure to shorten the amount of time third parties had with the models prior to release.”",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Wang said she oversaw the launch of six OpenAI models, which involved “an immense amount of top-down pressure to shorten the amount of time third parties had with the models prior to release.”"
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "Fortune",
+      "date": "2026-12-17",
+      "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
       ]
     },
     {
@@ -1755,7 +2267,7 @@
       },
       "source": "Google DeepMind",
       "date": "2026-12-17",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -1784,6 +2296,35 @@
       "url": "https://sierra.ai/blog/poppy-in-korea",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Sierra AI",
+      "candidateModel": "enterprise",
+      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Sierra AI",
+          "buyer": "companies",
+          "offering": "api",
+          "billingUnit": "",
+          "priceOrRevenue": "$150M",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Sierra AI",
+      "date": "2026-12-17",
+      "url": "https://sierra.ai/blog/product",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:recurringRevenue"
       ]
     },
     {
@@ -1869,7 +2410,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-17",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv",
       "reasons": [
         "missing:buyer",
         "missing:priceOrRevenue"
@@ -1898,7 +2439,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-17",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv",
       "reasons": [
         "missing:buyer",
         "missing:priceOrRevenue"
@@ -1930,151 +2471,6 @@
       "source": "Hugging Face Blog",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Hugging Face",
-      "candidateKind": "expand",
-      "signal": "Wang said she oversaw the launch of six OpenAI models, which involved “an immense amount of top-down pressure to shorten the amount of time third parties had with the models prior to release.”",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Wang said she oversaw the launch of six OpenAI models, which involved “an immense amount of top-down pressure to shorten the amount of time third parties had with the models prior to release.”"
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Fortune",
-      "date": "2026-12-17",
-      "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Hugging Face",
-      "candidateKind": "invest",
-      "signal": "Create funding pools for accelerating transparent, safety-oriented research directed towards the frontier of open models that can build resilience and understanding of risk",
-      "kind": "invest",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Create funding pools for accelerating transparent, safety-oriented research directed towards the frontier of open models that can build resilience and understanding of risk."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Hugging Face Blog",
-      "date": "2026-12-16",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Apple",
-      "candidateModel": "hardware",
-      "signal": "Apple Home Collection requires an iPhone running iOS 27.3 or later for NFC pairing",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Apple",
-          "buyer": "",
-          "offering": "the UK starting early 2027.\nApp",
-          "billingUnit": "",
-          "priceOrRevenue": "$399.95",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Apple Newsroom",
-      "date": "2026-12-16",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Microsoft",
-      "candidateModel": "enterprise",
-      "signal": "Microsoft and Intel: Digital sovereignty from silicon to cloud | Microsoft Azure Blog",
-      "model": "enterprise",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Microsoft",
-          "buyer": "",
-          "offering": "",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "offering",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Microsoft Azure Blog",
-      "date": "2026-12-16",
-      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-      "reasons": [
-        "missing:buyer",
-        "missing:offering",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Databricks",
-      "candidateModel": "enterprise",
-      "signal": "Introducing Unity Ontology: the open, governed context layer for enterprise AI | Databricks Blog",
-      "model": "enterprise",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Databricks",
-          "buyer": "",
-          "offering": "also govern context.\nAny MCP-compatible agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Databricks",
-      "date": "2026-12-16",
-      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -2137,6 +2533,182 @@
       ]
     },
     {
+      "type": "monetization",
+      "company": "Databricks",
+      "candidateModel": "enterprise",
+      "signal": "Introducing Unity Ontology: the open, governed context layer for enterprise AI | Databricks Blog",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Databricks",
+          "buyer": "",
+          "offering": "also govern context.\nAny MCP-compatible agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Databricks",
+      "date": "2026-12-16",
+      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Hugging Face",
+      "candidateKind": "invest",
+      "signal": "Create funding pools for accelerating transparent, safety-oriented research directed towards the frontier of open models that can build resilience and understanding of risk",
+      "kind": "invest",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Create funding pools for accelerating transparent, safety-oriented research directed towards the frontier of open models that can build resilience and understanding of risk."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "Hugging Face Blog",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Apple",
+      "candidateModel": "hardware",
+      "signal": "Apple Home Collection requires an iPhone running iOS 27.3 or later for NFC pairing",
+      "model": "hardware",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Apple",
+          "buyer": "",
+          "offering": "the UK starting early 2027.\nApp",
+          "billingUnit": "",
+          "priceOrRevenue": "$399.95",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Apple Newsroom",
+      "date": "2026-12-16",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Microsoft",
+      "candidateModel": "enterprise",
+      "signal": "Microsoft and Intel: Digital sovereignty from silicon to cloud | Microsoft Azure Blog",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Microsoft",
+          "buyer": "",
+          "offering": "",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "offering",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Microsoft Azure Blog",
+      "date": "2026-12-16",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer",
+      "reasons": [
+        "missing:buyer",
+        "missing:offering",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Meta AI",
+      "candidateModel": "usage",
+      "signal": "Meta does allow people to connect up to five personal AI agents to WhatsApp by using an API key, but agents connected in this way cannot access anything beyond one chat with their user, so it can’t be, for example, pulled into group chats or answer questions about other chats",
+      "model": "usage",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Meta AI",
+          "buyer": "user",
+          "offering": "WhatsApp to allow other AI agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Meta AI",
+      "candidateKind": "expand",
+      "signal": "Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
       "type": "direction",
       "company": "Google DeepMind",
       "candidateKind": "expand",
@@ -2154,7 +2726,7 @@
       },
       "source": "Android Authority",
       "date": "2026-12-15",
-      "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/",
+      "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2182,7 +2754,7 @@
       },
       "source": "Android Authority",
       "date": "2026-12-15",
-      "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753/",
+      "url": "https://www.androidauthority.com/android-18-beta-1-ai-assistant-roles-apk-teardown-3746753",
       "reasons": [
         "missing:buyer",
         "missing:priceOrRevenue"
@@ -2190,56 +2762,35 @@
     },
     {
       "type": "monetization",
-      "company": "Meta AI",
+      "company": "Amazon",
       "candidateModel": "usage",
-      "signal": "Meta does allow people to connect up to five personal AI agents to WhatsApp by using an API key, but agents connected in this way cannot access anything beyond one chat with their user, so it can’t be, for example, pulled into group chats or answer questions about other chats",
+      "signal": "Figure 2: Amazon Bedrock Gateway identifies, authorizes, budgets and records every request before it reaches a model With budget control in place, smart routing in Amazon Bedrock , also in gated preview, can lower total inference costs",
       "model": "usage",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Meta AI",
-          "buyer": "user",
-          "offering": "WhatsApp to allow other AI agent",
+          "seller": "Amazon",
+          "buyer": "",
+          "offering": "control AI costs and govern agent",
           "billingUnit": "",
           "priceOrRevenue": "",
           "recurringRevenue": ""
         },
         "missing": [
+          "buyer",
           "billingUnit",
           "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "TechCrunch",
-      "date": "2026-12-15",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "Amazon Web Services",
+      "date": "2026-12-14",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
       "reasons": [
+        "missing:buyer",
         "missing:billingUnit",
         "missing:priceOrRevenue",
         "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Meta AI",
-      "candidateKind": "expand",
-      "signal": "Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "TechCrunch",
-      "date": "2026-12-15",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
       ]
     },
     {
@@ -2260,7 +2811,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-14",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2288,7 +2839,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-14",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
       "reasons": [
         "missing:billingUnit",
         "missing:recurringRevenue"
@@ -2316,7 +2867,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
       "reasons": [
         "missing:buyer"
       ]
@@ -2339,7 +2890,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2366,7 +2917,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
       "reasons": [
         "missing:buyer"
       ]
@@ -2389,7 +2940,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2419,7 +2970,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -2451,7 +3002,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
       "reasons": [
         "missing:billingUnit",
         "missing:priceOrRevenue",
@@ -2476,7 +3027,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2505,41 +3056,8 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-14",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
       "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "Figure 2: Amazon Bedrock Gateway identifies, authorizes, budgets and records every request before it reaches a model With budget control in place, smart routing in Amazon Bedrock , also in gated preview, can lower total inference costs",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "control AI costs and govern agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Amazon Web Services",
-      "date": "2026-12-14",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "reasons": [
-        "missing:buyer",
         "missing:billingUnit",
         "missing:priceOrRevenue",
         "missing:recurringRevenue"
@@ -2563,7 +3081,7 @@
       },
       "source": "Inc42",
       "date": "2026-12-12",
-      "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
+      "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2592,7 +3110,7 @@
       },
       "source": "Google DeepMind",
       "date": "2026-12-11",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -2679,7 +3197,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-08",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
       "reasons": [
         "missing:billingUnit",
         "missing:priceOrRevenue",
@@ -2750,7 +3268,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-07",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2780,7 +3298,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-12-03",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -2806,7 +3324,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-03",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2829,7 +3347,7 @@
       },
       "source": "NVIDIA Blog",
       "date": "2026-12-03",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2857,7 +3375,7 @@
       },
       "source": "Microsoft Azure Blog",
       "date": "2026-12-02",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
       "reasons": [
         "missing:billingUnit",
         "missing:recurringRevenue"
@@ -2881,7 +3399,7 @@
       },
       "source": "Microsoft Azure Blog",
       "date": "2026-12-02",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2904,7 +3422,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-11-30",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2933,7 +3451,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-11-30",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -2958,7 +3476,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-11-30",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -2988,7 +3506,7 @@
       },
       "source": "Apple Newsroom",
       "date": "2026-11-30",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -3121,6 +3639,39 @@
       "source": "Writer",
       "date": "2026-11-27",
       "url": "https://writer.com/blog/ai-engines-rank-evidence",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Writer",
+      "candidateModel": "enterprise",
+      "signal": "Real-world use cases, insights, and implementation stories organized by business function and sector AI agents at work – 2 min read The retail business is about to change forever Ranjan Roy AI in action , Enterprise transformation , Healthcare & life sciences – 5 min read There are many costs healthcare plans can’t control",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Writer",
+          "buyer": "",
+          "offering": "AI agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Writer",
+      "date": "2026-11-27",
+      "url": "https://writer.com/blog/category/ai-agents-at-work/",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -3792,6 +4343,35 @@
       ]
     },
     {
+      "type": "monetization",
+      "company": "Sierra AI",
+      "candidateModel": "enterprise",
+      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Sierra AI",
+          "buyer": "companies",
+          "offering": "api",
+          "billingUnit": "",
+          "priceOrRevenue": "$150M",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Sierra AI",
+      "date": "2026-11-25",
+      "url": "https://sierra.ai/kr/blog/corporate",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
       "type": "direction",
       "company": "Sierra AI",
       "candidateKind": "expand",
@@ -3838,6 +4418,87 @@
       "source": "Sierra AI",
       "date": "2026-11-25",
       "url": "https://sierra.ai/de/blog/corporate",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Sierra AI",
+      "candidateModel": "enterprise",
+      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Sierra AI",
+          "buyer": "companies",
+          "offering": "api",
+          "billingUnit": "",
+          "priceOrRevenue": "$150M",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Sierra AI",
+      "date": "2026-11-25",
+      "url": "https://sierra.ai/jp/blog/corporate",
+      "reasons": [
+        "missing:billingUnit",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "Sierra AI",
+      "candidateKind": "expand",
+      "signal": "We launched Sierra just over two and a half years ago",
+      "kind": "expand",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "We launched Sierra just over two and a half years ago."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "Sierra AI",
+      "date": "2026-11-25",
+      "url": "https://sierra.ai/uk/blog/corporate",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Sierra AI",
+      "candidateModel": "enterprise",
+      "signal": "The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast",
+      "model": "enterprise",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Sierra AI",
+          "buyer": "companies",
+          "offering": "api",
+          "billingUnit": "",
+          "priceOrRevenue": "$150M",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Sierra AI",
+      "date": "2026-11-25",
+      "url": "https://sierra.ai/uk/blog/corporate",
       "reasons": [
         "missing:billingUnit",
         "missing:recurringRevenue"
@@ -4052,79 +4713,56 @@
     },
     {
       "type": "direction",
-      "company": "SpaceX",
-      "candidateKind": "invest",
-      "signal": "Innovaccer is a venture capital-backed company that has raised about $675 million to date, including a $275 million Series F round in January 2025",
-      "kind": "invest",
+      "company": "Meta AI",
+      "candidateKind": "expand",
+      "signal": "Anthropic is launching some new Claude AI features to help software engineers ship code",
+      "kind": "expand",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "Innovaccer is a venture capital-backed company that has raised about $675 million to date, including a $275 million Series F round in January 2025."
+          "actionStatement": "Anthropic is launching some new Claude AI features to help software engineers ship code."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "SiliconANGLE",
+      "source": "The Verge",
       "date": "2026-11-23",
-      "url": "https://siliconangle.com/2026/11/23/innovaccer-expands-gravity-voice-ai-agents-with-spacexsis-grok-voice-model",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
     },
     {
       "type": "monetization",
-      "company": "SpaceX",
-      "candidateModel": "ads",
-      "signal": "Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/ Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals",
-      "model": "ads",
+      "company": "Google DeepMind",
+      "candidateModel": "usage",
+      "signal": "Google says that connecting Google Wallet to Personal Intelligence lets users track their financial goals, cut everyday spending, and make better use of credit card rewards",
+      "model": "usage",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "SpaceX",
-          "buyer": "",
-          "offering": "Innovaccer expands Gravity Voice AI agent",
+          "seller": "Google DeepMind",
+          "buyer": "users",
+          "offering": "share context between their Gemini app",
           "billingUnit": "",
-          "priceOrRevenue": "$675 million",
+          "priceOrRevenue": "",
           "recurringRevenue": ""
         },
         "missing": [
-          "buyer",
           "billingUnit",
+          "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "SiliconANGLE",
+      "source": "TechCrunch",
       "date": "2026-11-23",
-      "url": "https://siliconangle.com/2026/11/23/innovaccer-expands-gravity-voice-ai-agents-with-spacexsis-grok-voice-model",
+      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
       "reasons": [
-        "missing:buyer",
         "missing:billingUnit",
+        "missing:priceOrRevenue",
         "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Amazon",
-      "candidateKind": "expand",
-      "signal": "Today, the cloud infrastructure giant unveiled a new family of open-weight “decision models” called Strands Decider v2, along with the debut of Box CLI, bringing native sandbox support for popular coding agents such as Claude Code, Codex and Kiro CLI",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Today, the cloud infrastructure giant unveiled a new family of open-weight “decision models” called Strands Decider v2, along with the debut of Box CLI, bringing native sandbox support for popular coding agents such as Claude Code, Codex and Kiro CLI."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "SiliconANGLE",
-      "date": "2026-11-23",
-      "url": "https://siliconangle.com/2026/11/23/aws-is-making-ai-agents-more-decisive-and-secure-with-its-latest-strands-updates",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
       ]
     },
     {
@@ -4190,57 +4828,80 @@
       ]
     },
     {
-      "type": "monetization",
-      "company": "Google DeepMind",
-      "candidateModel": "usage",
-      "signal": "Google says that connecting Google Wallet to Personal Intelligence lets users track their financial goals, cut everyday spending, and make better use of credit card rewards",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Google DeepMind",
-          "buyer": "users",
-          "offering": "share context between their Gemini app",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "TechCrunch",
-      "date": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
       "type": "direction",
-      "company": "Meta AI",
+      "company": "Amazon",
       "candidateKind": "expand",
-      "signal": "Anthropic is launching some new Claude AI features to help software engineers ship code",
+      "signal": "Today, the cloud infrastructure giant unveiled a new family of open-weight “decision models” called Strands Decider v2, along with the debut of Box CLI, bringing native sandbox support for popular coding agents such as Claude Code, Codex and Kiro CLI",
       "kind": "expand",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "Anthropic is launching some new Claude AI features to help software engineers ship code."
+          "actionStatement": "Today, the cloud infrastructure giant unveiled a new family of open-weight “decision models” called Strands Decider v2, along with the debut of Box CLI, bringing native sandbox support for popular coding agents such as Claude Code, Codex and Kiro CLI."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "The Verge",
+      "source": "SiliconANGLE",
       "date": "2026-11-23",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+      "url": "https://siliconangle.com/2026/11/23/aws-is-making-ai-agents-more-decisive-and-secure-with-its-latest-strands-updates",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "direction",
+      "company": "SpaceX",
+      "candidateKind": "invest",
+      "signal": "Innovaccer is a venture capital-backed company that has raised about $675 million to date, including a $275 million Series F round in January 2025",
+      "kind": "invest",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "entity": "",
+          "actionStatement": "Innovaccer is a venture capital-backed company that has raised about $675 million to date, including a $275 million Series F round in January 2025."
+        },
+        "missing": [
+          "entityMentionInEvidenceLine"
+        ]
+      },
+      "source": "SiliconANGLE",
+      "date": "2026-11-23",
+      "url": "https://siliconangle.com/2026/11/23/innovaccer-expands-gravity-voice-ai-agents-with-spacexsis-grok-voice-model",
+      "reasons": [
+        "missing:entityMentionInEvidenceLine"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "SpaceX",
+      "candidateModel": "ads",
+      "signal": "Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/ Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals",
+      "model": "ads",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "SpaceX",
+          "buyer": "",
+          "offering": "Innovaccer expands Gravity Voice AI agent",
+          "billingUnit": "",
+          "priceOrRevenue": "$675 million",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "recurringRevenue"
+        ]
+      },
+      "source": "SiliconANGLE",
+      "date": "2026-11-23",
+      "url": "https://siliconangle.com/2026/11/23/innovaccer-expands-gravity-voice-ai-agents-with-spacexsis-grok-voice-model",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:recurringRevenue"
       ]
     },
     {
@@ -4551,91 +5212,81 @@
     },
     {
       "type": "direction",
-      "company": "Anthropic",
+      "company": "NVIDIA",
       "candidateKind": "invest",
-      "signal": "An evaluation by Artificial Analysis shows that OpenAI's new GPT-6.2 Astra and Sol models produce answers 34 to 40 percent shorter than their predecessors, answer questions more directly, and use far fewer headings and em dashes",
+      "signal": "TW ANTH.PVT 3 AI Infrastructure Stocks Retail Investors Are Watching As Rate Signals Shift Simply Wall St. • 1mo ago 2345",
       "kind": "invest",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "An evaluation by Artificial Analysis shows that OpenAI's new GPT-6.2 Astra and Sol models produce answers 34 to 40 percent shorter than their predecessors, answer questions more directly, and use far fewer headings and em dashes."
+          "actionStatement": "TW ANTH.PVT 3 AI Infrastructure Stocks Retail Investors Are Watching As Rate Signals Shift Simply Wall St. • 1mo ago 2345."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "The Decoder",
+      "source": "Yahoo Finance",
       "date": "2026-11-22",
-      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
     },
     {
       "type": "monetization",
-      "company": "Apple",
+      "company": "NVIDIA",
       "candidateModel": "hardware",
-      "signal": "Last week in Power On : Apple bets on Siri AI app integrations as the main draw for its smart glasses coming in 2027",
+      "signal": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders",
       "model": "hardware",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Apple",
+          "seller": "NVIDIA",
           "buyer": "",
-          "offering": "Apple Risks Losing the AI Agent",
+          "offering": "",
           "billingUnit": "",
-          "priceOrRevenue": "",
+          "priceOrRevenue": "$1.28",
           "recurringRevenue": ""
         },
         "missing": [
           "buyer",
+          "offering",
           "billingUnit",
-          "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "Bloomberg.com",
+      "source": "Yahoo Finance",
       "date": "2026-11-22",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
       "reasons": [
         "missing:buyer",
+        "missing:offering",
         "missing:billingUnit",
-        "missing:priceOrRevenue",
         "missing:recurringRevenue"
       ]
     },
     {
-      "type": "monetization",
-      "company": "Apple",
-      "candidateModel": "hardware",
-      "signal": "Also: A look at the company’s next device updates and a review of the iPhone Duo’s new face unlock feature",
-      "model": "hardware",
+      "type": "direction",
+      "company": "NVIDIA",
+      "candidateKind": "invest",
+      "signal": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders",
+      "kind": "invest",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "Apple",
-          "buyer": "",
-          "offering": "Apple Risks Losing the AI Agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
+          "entity": "",
+          "actionStatement": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders."
         },
         "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
+          "entityMentionInEvidenceLine"
         ]
       },
-      "source": "Bloomberg.com",
+      "source": "Yahoo Finance",
       "date": "2026-11-22",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
       "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
+        "missing:entityMentionInEvidenceLine"
       ]
     },
     {
@@ -4738,80 +5389,90 @@
       ]
     },
     {
-      "type": "direction",
-      "company": "NVIDIA",
-      "candidateKind": "invest",
-      "signal": "TW ANTH.PVT 3 AI Infrastructure Stocks Retail Investors Are Watching As Rate Signals Shift Simply Wall St. • 1mo ago 2345",
-      "kind": "invest",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "TW ANTH.PVT 3 AI Infrastructure Stocks Retail Investors Are Watching As Rate Signals Shift Simply Wall St. • 1mo ago 2345."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Yahoo Finance",
-      "date": "2026-11-22",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
       "type": "monetization",
-      "company": "NVIDIA",
+      "company": "Apple",
       "candidateModel": "hardware",
-      "signal": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders",
+      "signal": "Last week in Power On : Apple bets on Siri AI app integrations as the main draw for its smart glasses coming in 2027",
       "model": "hardware",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
-          "seller": "NVIDIA",
+          "seller": "Apple",
           "buyer": "",
-          "offering": "",
+          "offering": "Apple Risks Losing the AI Agent",
           "billingUnit": "",
-          "priceOrRevenue": "$1.28",
+          "priceOrRevenue": "",
           "recurringRevenue": ""
         },
         "missing": [
           "buyer",
-          "offering",
           "billingUnit",
+          "priceOrRevenue",
           "recurringRevenue"
         ]
       },
-      "source": "Yahoo Finance",
+      "source": "Bloomberg.com",
       "date": "2026-11-22",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review",
       "reasons": [
         "missing:buyer",
-        "missing:offering",
         "missing:billingUnit",
+        "missing:priceOrRevenue",
+        "missing:recurringRevenue"
+      ]
+    },
+    {
+      "type": "monetization",
+      "company": "Apple",
+      "candidateModel": "hardware",
+      "signal": "Also: A look at the company’s next device updates and a review of the iPhone Duo’s new face unlock feature",
+      "model": "hardware",
+      "classificationGate": {
+        "status": "review-pending",
+        "fields": {
+          "seller": "Apple",
+          "buyer": "",
+          "offering": "Apple Risks Losing the AI Agent",
+          "billingUnit": "",
+          "priceOrRevenue": "",
+          "recurringRevenue": ""
+        },
+        "missing": [
+          "buyer",
+          "billingUnit",
+          "priceOrRevenue",
+          "recurringRevenue"
+        ]
+      },
+      "source": "Bloomberg.com",
+      "date": "2026-11-22",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review",
+      "reasons": [
+        "missing:buyer",
+        "missing:billingUnit",
+        "missing:priceOrRevenue",
         "missing:recurringRevenue"
       ]
     },
     {
       "type": "direction",
-      "company": "NVIDIA",
+      "company": "Anthropic",
       "candidateKind": "invest",
-      "signal": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders",
+      "signal": "An evaluation by Artificial Analysis shows that OpenAI's new GPT-6.2 Astra and Sol models produce answers 34 to 40 percent shorter than their predecessors, answer questions more directly, and use far fewer headings and em dashes",
       "kind": "invest",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "This scale is already visible in its NT$1.28t hardware revenue and sizeable market cap, while one unseen funding and cash flow pressure still hangs over how much of that AI demand ultimately reaches shareholders."
+          "actionStatement": "An evaluation by Artificial Analysis shows that OpenAI's new GPT-6.2 Astra and Sol models produce answers 34 to 40 percent shorter than their predecessors, answer questions more directly, and use far fewer headings and em dashes."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "Yahoo Finance",
+      "source": "The Decoder",
       "date": "2026-11-22",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-halt-puts-110801083.html",
+      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
@@ -4875,141 +5536,6 @@
       "source": "AWS Machine Learning Blog",
       "date": "2026-11-22",
       "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Microsoft",
-      "candidateKind": "expand",
-      "signal": "GPT-4 launched in March 2023 with 8,192 tokens",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "GPT-4 launched in March 2023 with 8,192 tokens."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "The Decoder",
-      "date": "2026-11-21",
-      "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Scale AI",
-      "candidateKind": "invest",
-      "signal": "\"If you ever feel stupid, just know that I didn't invest in Anthropic at $183B because I wanted to continue supporting my ex's lifestyle,\" Guo wrote on X",
-      "kind": "invest",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "\"If you ever feel stupid, just know that I didn't invest in Anthropic at $183B because I wanted to continue supporting my ex's lifestyle,\" Guo wrote on X."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Business Insider",
-      "date": "2026-11-21",
-      "url": "https://www.businessinsider.com/lucy-guo-scale-ai-ex-girlfriend-anthropic-investment-2026-11",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Scale AI",
-      "candidateKind": "invest",
-      "signal": "We do crazy things for love — in Lucy Guo's case, she says that includes passing on an Anthropic investment that could've netted a billion dollars",
-      "kind": "invest",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "We do crazy things for love — in Lucy Guo's case, she says that includes passing on an Anthropic investment that could've netted a billion dollars."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Business Insider",
-      "date": "2026-11-21",
-      "url": "https://www.businessinsider.com/lucy-guo-scale-ai-ex-girlfriend-anthropic-investment-2026-11",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "Distributed KV caching with Amazon ElastiCache can cut self-hosted LLM inference costs by up to 40% and time to first token (TTFT) by up to 80%",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "with the distributed KV caching agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-21",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "hardware",
-      "signal": "Your conversations, agents, and files sync across web, desktop, and mobile, so you can start in your browser and pick up on your phone or in the desktop app, where Quick can work with files on your computer",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "and agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-21",
-      "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
       "reasons": [
         "missing:buyer",
         "missing:billingUnit",
@@ -5118,689 +5644,46 @@
     },
     {
       "type": "direction",
-      "company": "Apple",
-      "candidateKind": "expand",
-      "signal": "Many companies have already launched AI agents for public use this year",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Many companies have already launched AI agents for public use this year."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Engadget",
-      "date": "2026-11-20",
-      "url": "https://www.engadget.com/2322586/job-posting-seemingly-confirms-apple-is-working-on-its-own-ai-agent-for-coding-and-other-tasks",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Anthropic",
-      "candidateKind": "ma",
-      "signal": "Palo Alto Networks remains one of the most acquisitive cybersecurity companies out there, once again laying out a tidy sum this week, buying AI startup Applied Compute this week $4.5 billion",
-      "kind": "ma",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Palo Alto Networks remains one of the most acquisitive cybersecurity companies out there, once again laying out a tidy sum this week, buying AI startup Applied Compute this week $4.5 billion."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "SiliconANGLE",
-      "date": "2026-11-20",
-      "url": "https://siliconangle.com/2026/11/20/anthropic-goes-public-but-is-it-too-late-to-save-the-ai-trade",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Apple",
-      "candidateModel": "hardware",
-      "signal": "Apple joins the race for AI agents that control your device while raising new barriers for competitors",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Apple",
-          "buyer": "users",
-          "offering": "joins the race for AI agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "The Decoder",
-      "date": "2026-11-20",
-      "url": "https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Apple",
-      "candidateModel": "hardware",
-      "signal": "After Meta, OpenAI, Anthropic, and Google launched their own AI agents, Apple is now building one too - while making it harder for rivals to access its devices",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Apple",
-          "buyer": "users",
-          "offering": "joins the race for AI agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "The Decoder",
-      "date": "2026-11-20",
-      "url": "https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Apple",
-      "candidateKind": "expand",
-      "signal": "Major labs like Anthropic and OpenAI have launched such services, while other major tech brands — like Meta, which recently launched its Muse agent line — have also moved into the space",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Major labs like Anthropic and OpenAI have launched such services, while other major tech brands — like Meta, which recently launched its Muse agent line — have also moved into the space."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "TechCrunch",
-      "date": "2026-11-20",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Anthropic",
-      "candidateModel": "ads",
-      "signal": "Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/ Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals",
-      "model": "ads",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Anthropic",
-          "buyer": "",
-          "offering": "financially by buying your AWS service",
-          "billingUnit": "",
-          "priceOrRevenue": "$93 billion",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "SiliconANGLE",
-      "date": "2026-11-20",
-      "url": "https://siliconangle.com/2026/11/20/anthropic-researcher-claims-to-have-proven-riemann-hypothesis-using-claude",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Meta AI",
-      "candidateModel": "hardware",
-      "signal": "Amazon just slashed the price of Meta Ray-Ban smart glasses - up to 25% off - ZDNET",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Meta AI",
-          "buyer": "",
-          "offering": "or Transition lenses.\nThe second-gen model",
-          "billingUnit": "",
-          "priceOrRevenue": "$113",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "ZDNET",
-      "date": "2026-11-20",
-      "url": "https://www.zdnet.com/article/meta-ray-ban-gen-2-smart-glasses-black-friday-deal-2026",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Meta AI",
-      "candidateModel": "hardware",
-      "signal": "Meta’s Ray-Bans are actually sleek and stylish, and designed for people who already wear glasses, with robust prescription lens support and the option for shaded or Transition lenses",
-      "model": "hardware",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Meta AI",
-          "buyer": "",
-          "offering": "or Transition lenses.\nThe second-gen model",
-          "billingUnit": "",
-          "priceOrRevenue": "$113",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "ZDNET",
-      "date": "2026-11-20",
-      "url": "https://www.zdnet.com/article/meta-ray-ban-gen-2-smart-glasses-black-friday-deal-2026",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "NVIDIA",
+      "company": "Scale AI",
       "candidateKind": "invest",
-      "signal": "The laptop’s $3,199.99 price tag might be a bit heavy for most users, but if you’re into AI development or need the extra horsepower to use local AI and supercharge your productivity, this should be a solid investment",
+      "signal": "\"If you ever feel stupid, just know that I didn't invest in Anthropic at $183B because I wanted to continue supporting my ex's lifestyle,\" Guo wrote on X",
       "kind": "invest",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "The laptop’s $3,199.99 price tag might be a bit heavy for most users, but if you’re into AI development or need the extra horsepower to use local AI and supercharge your productivity, this should be a solid investment."
+          "actionStatement": "\"If you ever feel stupid, just know that I didn't invest in Anthropic at $183B because I wanted to continue supporting my ex's lifestyle,\" Guo wrote on X."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "Tom's Hardware",
-      "date": "2026-11-20",
-      "url": "https://www.tomshardware.com/laptops/you-can-now-put-a-powerful-ai-laptop-in-your-bag-with-the-hp-omnibook-ultra-this-nvidia-rtx-spark-laptop-is-now-available-on-best-buy-for-just-usd133-34-a-month",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Hugging Face",
-      "candidateModel": "usage",
-      "signal": "It’s a multimodal Mixture-of-Experts with ~26B physical total and 3B active parameters per token",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Hugging Face",
-          "buyer": "",
-          "offering": "",
-          "billingUnit": "per token",
-          "priceOrRevenue": "",
-          "recurringRevenue": "yes"
-        },
-        "missing": [
-          "buyer",
-          "offering",
-          "priceOrRevenue"
-        ]
-      },
-      "source": "Hugging Face Blog",
-      "date": "2026-11-20",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "reasons": [
-        "missing:buyer",
-        "missing:offering",
-        "missing:priceOrRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Sierra AI",
-      "candidateModel": "ads",
-      "signal": "Made it easier for companies to adopt the protocol in stages, starting with the basics and adding capabilities over time; Expanded a company’s ability to provide guidance and collect feedback from the personal agent; Introduced extensions, such as the commerce extension co-authored by Shopify, so industries can build on the core protocol without changing it",
-      "model": "ads",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Sierra AI",
-          "buyer": "bank",
-          "offering": "Releasing Personal Agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Sierra AI",
-      "date": "2026-11-20",
-      "url": "https://sierra.ai/blog/releasing-poppy",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Sierra AI",
-      "candidateKind": "expand",
-      "signal": "Made it easier for companies to adopt the protocol in stages, starting with the basics and adding capabilities over time; Expanded a company’s ability to provide guidance and collect feedback from the personal agent; Introduced extensions, such as the commerce extension co-authored by Shopify, so industries can build on the core protocol without changing it",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Made it easier for companies to adopt the protocol in stages, starting with the basics and adding capabilities over time; Expanded a company’s ability to provide guidance and collect feedback from the personal agent; Introduced extensions, such as the commerce extension co-authored by Shopify, so industries can build on the core protocol without changing it."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Sierra AI",
-      "date": "2026-11-20",
-      "url": "https://sierra.ai/blog/releasing-poppy",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Sierra AI",
-      "candidateModel": "ads",
-      "signal": "Sierra and Shopify bring Poppy to millions of merchants Shopify powers businesses in more than 175 countries, and every Shopify store supports Universal Commerce Protocol (UCP) by default",
-      "model": "ads",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Sierra AI",
-          "buyer": "bank",
-          "offering": "Releasing Personal Agent",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Sierra AI",
-      "date": "2026-11-20",
-      "url": "https://sierra.ai/blog/releasing-poppy",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "Amazon SageMaker Inference: 2026 launches in review, part 2 | Amazon Web Services",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Amazon Web Service",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "Inference recommendations launched in April as an API",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Amazon Web Service",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Amazon",
-      "candidateKind": "expand",
-      "signal": "Inference recommendations launched in April as an API",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "Inference recommendations launched in April as an API."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
+      "source": "Business Insider",
+      "date": "2026-11-21",
+      "url": "https://www.businessinsider.com/lucy-guo-scale-ai-ex-girlfriend-anthropic-investment-2026-11",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
     },
     {
       "type": "direction",
-      "company": "Amazon",
-      "candidateKind": "expand",
-      "signal": "In the spring, they launched a customer support assistant on a 70B-parameter model behind a single SageMaker AI endpoint, using the launches from part 1",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "In the spring, they launched a customer support assistant on a 70B-parameter model behind a single SageMaker AI endpoint, using the launches from part 1."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Anthropic",
-      "candidateModel": "ads",
-      "signal": "Aggregate gross proceeds from the initial public offering, including the shares sold by the selling stockholders, and the concurrent private placement were approximately $119.5 billion, before deducting underwriting discounts and commissions and other offering expenses",
-      "model": "ads",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Anthropic",
-          "buyer": "",
-          "offering": "the concurrent private placement were app",
-          "billingUnit": "commission",
-          "priceOrRevenue": "$119.5 billion",
-          "recurringRevenue": "yes"
-        },
-        "missing": [
-          "buyer"
-        ]
-      },
-      "source": "Anthropic",
-      "date": "2026-11-20",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "reasons": [
-        "missing:buyer"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Writer",
-      "candidateKind": "expand",
-      "signal": "It became the place where the leaders managing their teams’ rollouts, as well as their security and IT partners, can get the visibility and control they need to understand how WRITER is being used across their organization, scale what’s working, manage costs, and govern agents",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "It became the place where the leaders managing their teams’ rollouts, as well as their security and IT partners, can get the visibility and control they need to understand how WRITER is being used across their organization, scale what’s working, manage costs, and govern agents."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "Writer",
-      "date": "2026-11-20",
-      "url": "https://writer.com/blog/control-center",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Writer",
+      "company": "Scale AI",
       "candidateKind": "invest",
-      "signal": "Basically, it turns your legacy SEO investment into GEO fuel without starting from scratch",
+      "signal": "We do crazy things for love — in Lucy Guo's case, she says that includes passing on an Anthropic investment that could've netted a billion dollars",
       "kind": "invest",
       "classificationGate": {
         "status": "review-pending",
         "fields": {
           "entity": "",
-          "actionStatement": "Basically, it turns your legacy SEO investment into GEO fuel without starting from scratch."
+          "actionStatement": "We do crazy things for love — in Lucy Guo's case, she says that includes passing on an Anthropic investment that could've netted a billion dollars."
         },
         "missing": [
           "entityMentionInEvidenceLine"
         ]
       },
-      "source": "Writer",
-      "date": "2026-11-20",
-      "url": "https://writer.com/blog/seo-to-geo-natural-language-queries",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Sierra AI",
-      "candidateModel": "enterprise",
-      "signal": "Our new whitepaper, Personal agents and the enterprise , explores how personal agents could change demand and competition, how companies can serve customers directly and through their agents, and how to turn deeper engagement into lasting value",
-      "model": "enterprise",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Sierra AI",
-          "buyer": "companies",
-          "offering": "How personal agent",
-          "billingUnit": "",
-          "priceOrRevenue": "10 million",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "billingUnit",
-          "recurringRevenue"
-        ]
-      },
-      "source": "Sierra AI",
-      "date": "2026-11-20",
-      "url": "https://sierra.ai/blog/personal-agents-insights",
-      "reasons": [
-        "missing:billingUnit",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters | Amazon Web Services",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Amazon Web Service",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Amazon",
-      "candidateKind": "expand",
-      "signal": "The challenge: Capacity spread across clusters and Regions Models are getting larger, and the GPU capacity to serve them is harder to find",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "The challenge: Capacity spread across clusters and Regions Models are getting larger, and the GPU capacity to serve them is harder to find."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "reasons": [
-        "missing:entityMentionInEvidenceLine"
-      ]
-    },
-    {
-      "type": "monetization",
-      "company": "Amazon",
-      "candidateModel": "usage",
-      "signal": "The Global Inference Gateway helps you get more from the GPU capacity you already have, with less to operate",
-      "model": "usage",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "seller": "Amazon",
-          "buyer": "",
-          "offering": "Amazon Web Service",
-          "billingUnit": "",
-          "priceOrRevenue": "",
-          "recurringRevenue": ""
-        },
-        "missing": [
-          "buyer",
-          "billingUnit",
-          "priceOrRevenue",
-          "recurringRevenue"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "reasons": [
-        "missing:buyer",
-        "missing:billingUnit",
-        "missing:priceOrRevenue",
-        "missing:recurringRevenue"
-      ]
-    },
-    {
-      "type": "direction",
-      "company": "Amazon",
-      "candidateKind": "expand",
-      "signal": "The Global Inference Gateway helps you get more from the GPU capacity you already have, with less to operate",
-      "kind": "expand",
-      "classificationGate": {
-        "status": "review-pending",
-        "fields": {
-          "entity": "",
-          "actionStatement": "The Global Inference Gateway helps you get more from the GPU capacity you already have, with less to operate."
-        },
-        "missing": [
-          "entityMentionInEvidenceLine"
-        ]
-      },
-      "source": "AWS Machine Learning Blog",
-      "date": "2026-11-20",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
+      "source": "Business Insider",
+      "date": "2026-11-21",
+      "url": "https://www.businessinsider.com/lucy-guo-scale-ai-ex-girlfriend-anthropic-investment-2026-11",
       "reasons": [
         "missing:entityMentionInEvidenceLine"
       ]
